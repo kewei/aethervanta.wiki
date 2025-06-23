@@ -1,0 +1,1 @@
+The Wiki page describes the concept of the development of this software, including the software design and related technical contents.
